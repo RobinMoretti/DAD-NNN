@@ -97,14 +97,6 @@ Toutes ses actions sont obligatoire pour tous les étudiants
 
   Écriture d’un document réunissant une recherche théorique, un tableau de bord des avancés et des expériementations. 
 
-- [ ] **Contribution aux ressources**
-
-  Des ressources communes sont régulièrement enrichies. Chaque étudiant·e est tenu·e d’y apporter au moins une contribution, dans une logique de partage et de collaboration [ici https://wiki.dad.ynh.fr/shelves/ressources.](https://wiki.dad.ynh.fr/shelves/ressources) 
-
-- [ ] **Présentation orale d’un sujet artistique ou design (documentation de recherche)**
-
-  En groupe, les étudiant·e·s réalisent une présentation orale d’environ 20 minutes portant sur un sujet artistique, théorique ou design de leur choix, suivie d’un échange collectif.
-
 - [ ] **Accrochage de rendu**
 
   À l’occasion d’un accrochage collectif, les étudiant·e·s présenteront l’ensemble des réalisations produites par une mise en espace.
