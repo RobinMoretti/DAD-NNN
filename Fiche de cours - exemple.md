@@ -1,28 +1,26 @@
 # Fiche Pédagogique
 
-## Informations Étudiant
+## Informations étudiant·e
 
-- **Nom :**   
+- **Nom :**
 
-- **Prénom :**   
+- **Prénom :**
 
-  
 
-## Profil et Connaissances
 
-### Présentation Personnelle
+## Profil et connaissances
 
-//Décrivez en quelques phrases vos objectifs à cours terme et long terme si vou en avez : 
+### Présentation personnelle
+
+// Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :
 
 ### Compétences
 
-**CODING**
+**CODE CRÉATIF**
 
-**GIT ET VERSIONNING**
+**GIT ET VERSIONING**
 
 **INTERACTIVITÉ ET RENDU TEMPS RÉEL**
-
-**GRAPHISME ET DESIGN D'INTERFACE**
 
 **INSTALLATION ET MISE EN ESPACE**
 
@@ -30,62 +28,70 @@
 
 
 
-## ## PROJETS
+## Projets
 
-# Projet 1
+### Projet 1
 
-### Sujet de Projet
+#### Sujet du projet
 
-- **Titre du projet :**   
-- **Description du projet (environ 150 mots) :** 
+- **Titre du projet :**
+- **Description du projet (environ 150 mots) :**
 
-### Thématiques de Recherche
+#### Thématiques de recherche
 
-- **Thématiques que vous souhaitez explorer :**   
-- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** 
+- **Thématiques que vous souhaitez explorer :**
+- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
 
-## Outils et Techniques
+#### Outils et techniques
 
-- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**   
-- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** 
+- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
+- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
 
-## Références Artistiques
+#### Références artistiques
 
-- **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**   
-- **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :** 
-
-
+- **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
+- **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
 
 
 
 ## Actions
 
-### Contribution à un Projet d'Autre Étudiant
+### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
-// Décrivez comment vous comptez contribuer au projet d'un autre étudiant (proposition d'idées, aide technique, etc.) : 
+// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
 
-### Contributions aux ressources
+### Accrochage de rendu
 
-Des ressources communes seront alimentées par tous. Chaque étudiant devra contribuer et enrichir cet ensemble de ressources.
+// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
 
-### **PRÉSENTATION DE 20 MINUTES SUR UN SUJET ARTISTIQUE/DESIGN (RECHERCHE THÉORIQUE)**
+### Contribution au logiciel
+
+// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
 
 
 
 ## Planification
 
-### Planning de Travail
+### Planning de travail
 
-- Établissez un planning des étapes clés pour votre projet :
-  - **Étape 1 :** Date et description   
-  - **Étape 2 :** Date et description   
-  - **Étape 3 :** Date et description 
+- Établissez un planning des étapes clés de votre projet :
+  - **Étape 1 :** date et description
+  - **Étape 2 :** date et description
+  - **Étape 3 :** date et description
 
 
 
-## Commentaires et Questions
+## Commentaires et questions
 
-//Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? : 
+// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
 
-# Journal de bord 
+## Journal de bord
 
+Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
+
+### JJ/MM/AAAA
+
+- **Ce que j'ai fait :**
+- **Problèmes rencontrés :**
+- **Prochaine étape :**
+- **Captures / liens :**

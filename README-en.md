@@ -1,119 +1,236 @@
-# New Narrative Forms – 2025–2026
+# New Digital Narratives (Nouvelles Narrations Numériques) - 2026-2027
+3rd Year Course Documentation
 
-Course Documentation – 3rd Year: New Forms of Narration, Section: Digital Art & Design
+*[Version française](README.md)*
 
-### Course Description
+## Course Description
 
-The main objective of this course is to guide students in the exploration of new forms of narration using digital and interactive tools. By adopting an approach based on autonomy, research, and experimentation, the course seeks to develop both technical skills (creative coding, 3D tools, interactivity, version control) and a critical reflection on contemporary narrative practices. Each student is encouraged to build a personal project grounded in a coherent artistic process, to document their progress, and to actively share their discoveries within a collaborative studio environment. The course invites students to consider narration as a space for plastic, theoretical, and technological experimentation, where taking alternate paths becomes a creative driving force.
-Students must validate specific actions and skills by creating projects that illustrate an artistic practice and document their process through the writing of a pedagogical file (research documentation).
-The course is assessed through continuous evaluation, based on individual progress, technical skill mastery, the quality of the completed projects, and involvement in both personal and group work. Active participation, accurate documentation using Git, and the ability to clearly present and justify one’s work are also considered.
+The main objective of this course is to guide students in exploring new forms of narration through digital and interactive tools. By adopting an approach based on autonomy, research and experimentation, the course aims to develop both technical skills (creative coding, 3D tools, interactivity, version control) and a critical reflection on contemporary narrative practices. Each student is encouraged to build a personal project grounded in a coherent artistic approach, to document their progress, and to actively share their discoveries within a collaborative studio. The course invites students to think of narration as a field of plastic, theoretical and technological experimentation, where taking side paths becomes a driver of creation.
+
+Students must validate **actions** and **skills** by creating projects that illustrate an artistic practice, and by documenting them through the writing of a **pedagogical file** (research documentation).
+
+Assessment is continuous and based on individual progress, mastery of technical skills, the quality of the work produced, and involvement in both personal and group work. Active participation, rigorous documentation with Git, and the ability to present and argue one's approach are also taken into account.
 
 ### Expected Deliverables
 
-A Git repository containing:
-- Your pedagogical file
-- Documentation of your projects:
-- Photos
-- Videos
-- Code
-- Notes
-- Mockups
-- Etc.
-### Evaluation Criteria
-- 1% Being present, breathing oxygen, exhaling carbon dioxide
-- 30% Mastery and validation of technical skills
-- 20% Completion of required actions
-- 30% Student’s progress and involvement
-- 19% Artistic and technical quality of the work produced
-### Skills & Required Actions
-#### Skills:
+**Git repository** containing:
+
+- your pedagogical file ([template to copy](Fiche%20de%20cours%20-%20exemple-en.md))
+- traces of your projects
+  - Photos
+  - Videos
+  - Code
+  - Notes
+  - Mockups
+  - Etc.
+
+
+### How will you be assessed?
+
+- 1% being present, breathing in oxygen, breathing out carbon dioxide
+- 20% validation of skills
+- 10% validation of mandatory actions
+- 20% progress and involvement
+- 49% artistic and technical quality of the work
+
+For the **creative coding** skill, assessment is based on two elements: the code produced in your projects and the written code test (Thursday 10 December). The test is a general multiple-choice quiz in pseudo-code: it does not depend on any language or software. It only covers the basic concepts listed in the "Creative coding" section below, excluding bonus items.
+
+The **mid-term grade** (Tuesday 1 December) covers everything: skills, actions, progress and work. It shows you where you stand and what is left to work on before the final presentation.
+
+### Skills and Actions
+
+### Skills:
 
 **CREATIVE CODING**
 
-Basic programming skills:
+Basic coding concepts. The choice of tools (language, software, engine) is entirely free.
 
-1. Variables:
+1. **Variables**
+   1. Understanding data types (integers, strings, booleans, etc.)
 
-    - Understanding data types (integers, strings, booleans, etc.)
-    - Scope of variables
-2. Conditions:
+   2. Variable scope
 
-    - Use of if, else if, and else
-    - Logical and comparison operators
-3. Loops:
+2. **Conditions**
+   1. Using if, else if and else
 
-    - Use of for and while loops
-    - Use of break and continue to control loop flow
-4. Lists:
+   2. Logical and comparison operators
 
-    - Creating, modifying, and accessing list (array) elements
-    - Methods for list manipulation (add, remove, sort)
-5. Functions:
+3. **Loops**
+   1. for and while loops
 
-    - Defining functions with parameters and return values
-    - Understanding anonymous functions and callbacks
-6. Object-Oriented Programming (OOP):
+   2. Using break and continue to control loop flow
 
-    - Creating and using classes and objects
-    - Concepts of inheritance and polymorphism
+4. **Lists**
+   1. Creating, modifying and accessing list (array) elements
+
+   2. List manipulation methods (add, remove, sort)
+
+5. **Functions**
+   1. Defining functions with parameters and return values
+
+   2. Understanding anonymous functions and callbacks
+
+6. **Object-Oriented Programming (OOP)**
+   1. Creating and using classes and objects
+   2. *Bonus:* inheritance and polymorphism
+
 
 **GIT AND VERSION CONTROL**
 
-All written content, research, and code must be managed with Git in a structured repository.
+All your texts, research and code must be centralised in a Git repository.
 
 **INTERACTIVITY AND REAL-TIME RENDERING**
 
-Creating content within interactive environments, including integration of custom-designed assets. This may involve modeling, texturing, rigging, and skinning in the context of, for example, a mini-game.
+Creating content in an interactive rendering tool, integrating assets you designed yourself. For example, this can include modelling a 3D model, texturing, rigging and skinning, integrated into a mini-game.
 
 **INSTALLATION AND SPATIAL SETUP**
 
-Students will practice how to install and present their creations in physical or virtual space, including the setup of digital objects, screens, spatial arrangements, etc.
+Installing and setting up your projects and creations in space. It is essential to practise the spatial arrangement of virtual objects, screens, etc.
 
 **PRESENTATION AND ARGUMENTATION**
 
-Public presentation of students' progress, research, and experiments to develop the ability to justify and communicate their creative choices.
+Public presentation of your progress, research and experiments, to practise arguing your point of view.
 
-### Required Actions
-All of the following actions are mandatory for every student:
-**☐ Collaborate on another student's project**
-Each student must contribute at least once to a peer's project. This can take the form of theoretical research, spatial installation, or technical assistance according to the skills covered in the course.
-**☐ Research documentation (pedagogical file)**
-Writing a document that compiles theoretical research, a progress tracker, and descriptions of experiments carried out.
-**☐ Contribute to shared resources**
-Common educational resources will be maintained collectively. Each student is required to contribute at least once to these resources, which are available here: https://wiki.dad.ynh.fr/shelves/ressources
-**☐ Oral presentation on an artistic or design topic**
-In small groups, students prepare a 20-minute oral presentation on an artistic, theoretical, or design-related topic of their choice, followed by a group discussion.
-**☐ Final collective exhibition**
-During a collective exhibition session, students will present all of their project outcomes through a spatial installation or display.
+### Skill validation criteria
+
+Non-exhaustive list of what is observed to validate each skill.
+
+**CREATIVE CODING**
+
+- The code in your projects uses the basic concepts (variables, conditions, loops, lists, functions, objects)
+- You can explain what your code does, line by line if needed
+- Your code is readable: clear variable names, useful comments
+- Passing the written code test (multiple-choice quiz)
+
+**GIT AND VERSION CONTROL**
+
+- Your repository is created in the first week and you have sent me the link on Google Classroom
+- You commit regularly, at least once per class day, with understandable messages
+- Your repository's README is up to date and presents your projects
+- Your files are organised in clear folders (code, images, notes…)
+
+**INTERACTIVITY AND REAL-TIME RENDERING**
+
+- At least one project runs in real time and reacts to an action (keyboard, mouse, sensor, sound…)
+- The project includes assets you created yourself
+- The project launches and runs without your help
+
+**INSTALLATION AND SPATIAL SETUP**
+
+- You have thought about the setup: screens, projection, objects, sound, position of the audience
+- A plan or mockup of the installation is included in your documentation
+- The installation is set up, tested and working on the day of the exhibition
+
+**PRESENTATION AND ARGUMENTATION**
+
+- You present your approach clearly and in a structured way
+- You cite artistic references and explain how they relate to your work
+- You answer questions and defend your choices
+
+### Actions:
+
+All of these actions are mandatory for every student.
+
+- [ ] **Research documentation** (pedagogical file)
+
+  Writing a document that brings together theoretical research, a progress dashboard and experiments.
+
+- [ ] **Oral presentation on an artistic or design topic (research documentation)**
+
+  In groups, students give an oral presentation of about 20 minutes on an artistic, theoretical or design topic of their choice, followed by a group discussion.
+
+- [ ] **Final exhibition**
+
+  During a collective exhibition, students present all the work they produced through a spatial setup.
+
+- [ ] **Contribution to software**
+
+  2026 is a pivotal year for software. Vibecoding is disrupting the industry and calling into question the very meaning of a tool designed for a group of people. What is at stake in creating a common, shared tool, at a time when anyone can produce their own custom tools, at a significant environmental cost?
+
+  Each student takes part in designing a common tool and in a collective reflection on the meaning of software.
 
 ### Schedule
-Week 1: Monday 3rd, Tuesday 4th & Friday 7th November
-Week 2: Monday 24th, Tuesday 25th & Friday 28th November
-Week 3: Monday 1st, Tuesday 2nd & Friday 5th December
-### Course Structure
-- Studio-based work
-- Technical demonstrations (on demand)
-- One-on-one or group feedback on progress
-- Group discussions and presentations
-### Resources and References
-https://wiki.dad.ynh.fr/shelves/ressources
-### The Pedagogical File
-The pedagogical file acts as a contract between instructor and student. It serves as the reference for the student’s profile, skill level, project progress, and personal objectives. Students are responsible for defining their projects, research topics, tools, and creative ambitions. The file must be supported by written rationale and relevant artistic references to ensure the process is credible. This document is the primary tool used to assess and validate each student's acquired skills.
-### Example Documentation from Previous Years
-Valérie: https://github.com/yongval/DAD-NNN-Valerie
-Eda: https://github.com/etz223/DAD-eda-tinmaz/blob/main/Fiche
-Émilie: https://github.com/emart2067/DAD-NNN-Emilie
 
-## Student Git Repositories
-- YDOGDU Aleyna
-- AMIOT Manon
-- BOUVARD Adèle
-- BRETON Mosa
-- JEAN Naya
-- KIM Suyeon
-- LEE Seoyul
-- MAKHLOUFI Alyssia
-- MASSART Alice
-- PARK Woosung
-- PLEKAN Ahafiia
-- POPOT Armand
+All classes take place in ADALAB 2 - 3DAD.
+
+**Week 1:** Monday 23 (9am-1pm and 2pm-5pm), Tuesday 24 (1pm-5pm), Thursday 26 (1pm-5pm) and Friday 27 (9am-1pm) November
+
+**Week 2:** Monday 30 November (9am-1pm and 2pm-5pm), Tuesday 1 (1pm-5pm), Thursday 3 (1pm-5pm) and Friday 4 (9am-1pm) December
+
+**Week 3:** Monday 7 (9am-1pm and 2pm-5pm), Tuesday 8 (1pm-5pm), Thursday 10 (1pm-5pm) and Friday 11 (9am-1pm) December
+
+**Deadlines:**
+
+- **Tuesday 1 December:** mid-term progress grade
+- **Thursday 10 December:** written code test
+- **Friday 11 December:** final exhibition
+
+### How the course works
+
+- Studio work
+- Technical demonstrations (on request)
+- One-on-one or group discussions on project progress
+- Group discussions and presentations
+
+### Resources and References
+
+[https://wiki.dad.ynh.fr/shelves/ressources](https://wiki.dad.ynh.fr/shelves/ressources)
+
+### The pedagogical file
+
+The pedagogical file is a kind of agreement between you and me. It will be the reference for your profile, your knowledge, the progress of your projects and your objectives. In practice, it is up to you to define your projects, research topics, tools and ambitions. All of this must be supported by an argument and artistic references to make your approach credible. I will use this document to assess you and validate your skills.
+
+### Getting started with Git
+
+1. Create a free account on [GitHub](https://github.com).
+2. Install [GitHub Desktop](https://desktop.github.com): it is easier than the terminal to start with.
+3. Create a public repository named `DAD-NNN-Firstname` (for example `DAD-NNN-Alyssia`).
+4. Add a `README.md` file: it is the home page of your repository. It is written in Markdown ([syntax guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)).
+5. Send me the link to your repository on Google Classroom in the first week.
+6. Commit at least once per class day, with a message describing what you did.
+
+**Images and videos:**
+
+- Compress your images before adding them (under 1 MB if possible).
+- Do not put your videos in the repository: host them on YouTube, Vimeo or PeerTube and add the link. GitHub rejects files larger than 100 MB.
+- To display an image in a Markdown file: `![description](images/my-image.jpg)`
+
+**On Mac:** add a `.gitignore` file containing `.DS_Store`, so you don't upload the hidden files created by the Finder.
+
+### Documentation examples from previous years:
+
+**Valérie**: https://github.com/yongval/DAD-NNN-Valerie
+
+**Eda**: https://github.com/etz223/DAD-eda-tinmaz/blob/main/Fiche
+
+**Émilie**: https://github.com/emart2067/DAD-NNN-Emilie
+
+
+
+## Student repository links
+
+**AMESTONN Nolan**
+
+**CREUSET--EMERY Thalie**
+
+**DOUIS Charlotte**
+
+**DUDARENKO Dana**
+
+**HAKOBYAN Inesa**
+
+**HALIMI Julie**
+
+**JANG Chae-ryoung**
+
+**KIM Se Ryoung**
+
+**LIKAFIA Sonia**
+
+**MAKHLOUFI Alyssia**
+
+**NGUYEN Thi Thuy Ha**
+
+**VALTON Lucie**
+
+**VANNIER--LIMODIN Margot**
