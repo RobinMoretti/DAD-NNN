@@ -64,11 +64,6 @@
 
 // Describe what you will present and how you plan to set it up in space:
 
-### Contribution to software
-
-// Describe your involvement in designing the common tool and your reflection on the meaning of software:
-
-
 
 ## Planning
 

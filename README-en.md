@@ -143,12 +143,6 @@ All of these actions are mandatory for every student.
 
   During a collective exhibition, students present all the work they produced through a spatial setup.
 
-- [ ] **Contribution to software**
-
-  2026 is a pivotal year for software. Vibecoding is disrupting the industry and calling into question the very meaning of a tool designed for a group of people. What is at stake in creating a common, shared tool, at a time when anyone can produce their own custom tools, at a significant environmental cost?
-
-  Each student takes part in designing a common tool and in a collective reflection on the meaning of software.
-
 ### Schedule
 
 All classes take place in ADALAB 2 - 3DAD.
@@ -209,28 +203,28 @@ The pedagogical file is a kind of agreement between you and me. It will be the r
 
 ## Student repository links
 
-**AMESTONN Nolan**
+**AMESTONN Nolan** : https://github.com/nolanamestonn-design/DAD_nouvelles_narration
 
-**CREUSET--EMERY Thalie**
+**CREUSET--EMERY Thalie** : https://github.com/thalie-c/DAD-NNN-Thalie
 
-**DOUIS Charlotte**
+**DOUIS Charlotte** : https://github.com/cdouis-ange/fiche-de-cours-exemple
 
-**DUDARENKO Dana**
+**DUDARENKO Dana** : https://github.com/Dana-Dudarenko/DAD-NNN-Dana
 
-**HAKOBYAN Inesa**
+**HAKOBYAN Inesa** : https://github.com/inesa44/DAD-NNN-Inesa
 
-**HALIMI Julie**
+**HALIMI Julie** : https://github.com/jujunetart/DAD-NNN-Julie
 
-**JANG Chae-ryoung**
+**JANG Chae-ryoung** : https://github.com/chaeryoungjang/DAD-NNN-Chae-ryoung
 
-**KIM Se Ryoung**
+**KIM Se Ryoung** : https://github.com/sukk05/DAD-NNN-Seryoung
 
-**LIKAFIA Sonia**
+**LIKAFIA Sonia** : https://github.com/mewmewte/DAD-NNN-Sonia
 
-**MAKHLOUFI Alyssia**
+**MAKHLOUFI Alyssia** : https://github.com/netartlyssia/DAD-NNN-Alyssia
 
-**NGUYEN Thi Thuy Ha**
+**NGUYEN Thi Thuy Ha** : https://github.com/thuyhA-ng/DAD-NNN-Ha
 
-**VALTON Lucie**
+**VALTON Lucie** : https://github.com/luv-creator-art/DAD-NNN_Lucie
 
-**VANNIER--LIMODIN Margot**
+**VANNIER--LIMODIN Margot** : https://github.com/M-arG0T-VALI/DAD-NNN-Margot

@@ -64,11 +64,6 @@
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
 
-### Contribution au logiciel
-
-// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
-
-
 
 ## Planification
 

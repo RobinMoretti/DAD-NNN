@@ -143,12 +143,6 @@ Toutes ces actions sont obligatoires pour tou·te·s les étudiant·e·s.
 
   À l’occasion d’un accrochage collectif, les étudiant·e·s présenteront l’ensemble des réalisations produites par une mise en espace.
 
-- [ ] **Contribution au logiciel**
-
-  2026 est une année charnière pour le logiciel. Le vibecoding bouleverse l'industrie et remet en question le sens même d'un outil conçu pour un groupe de personnes. Quels sont les enjeux de la création d'un outil commun et partagé, à l'heure où chacun·e peut produire ses propres outils sur mesure, au prix d'un coût environnemental important ?
-
-  Chaque étudiant·e participe à la conception d'un outil commun et à une réflexion collective sur le sens du logiciel.
-
 ### Calendrier
 
 Tous les cours ont lieu en ADALAB 2 - 3DAD.
@@ -209,28 +203,28 @@ La fiche pédagogique est une sorte de cahier des charges entre vous et moi. Ell
 
 ## Liens repos étudiants
 
-**AMESTONN Nolan**
+**AMESTONN Nolan** : https://github.com/nolanamestonn-design/DAD_nouvelles_narration
 
-**CREUSET--EMERY Thalie**
+**CREUSET--EMERY Thalie** : https://github.com/thalie-c/DAD-NNN-Thalie
 
-**DOUIS Charlotte**
+**DOUIS Charlotte** : https://github.com/cdouis-ange/fiche-de-cours-exemple
 
-**DUDARENKO Dana**
+**DUDARENKO Dana** : https://github.com/Dana-Dudarenko/DAD-NNN-Dana
 
-**HAKOBYAN Inesa**
+**HAKOBYAN Inesa** : https://github.com/inesa44/DAD-NNN-Inesa
 
-**HALIMI Julie**
+**HALIMI Julie** : https://github.com/jujunetart/DAD-NNN-Julie
 
-**JANG Chae-ryoung**
+**JANG Chae-ryoung** : https://github.com/chaeryoungjang/DAD-NNN-Chae-ryoung
 
-**KIM Se Ryoung**
+**KIM Se Ryoung** : https://github.com/sukk05/DAD-NNN-Seryoung
 
-**LIKAFIA Sonia**
+**LIKAFIA Sonia** : https://github.com/mewmewte/DAD-NNN-Sonia
 
-**MAKHLOUFI Alyssia**
+**MAKHLOUFI Alyssia** : https://github.com/netartlyssia/DAD-NNN-Alyssia
 
-**NGUYEN Thi Thuy Ha**
+**NGUYEN Thi Thuy Ha** : https://github.com/thuyhA-ng/DAD-NNN-Ha
 
-**VALTON Lucie**
+**VALTON Lucie** : https://github.com/luv-creator-art/DAD-NNN_Lucie
 
-**VANNIER--LIMODIN Margot**
+**VANNIER--LIMODIN Margot** : https://github.com/M-arG0T-VALI/DAD-NNN-Margot
